@@ -1,0 +1,17 @@
+{
+  "name": "ofqfw-security",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Omnidirectional Foundation security portal for security.ofqfw.org",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs --mode=primary",
+    "build:spare": "node scripts/build.mjs --mode=spare",
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
